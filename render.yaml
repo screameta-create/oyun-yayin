@@ -13,3 +13,5 @@ services:
         sync: false # yayin/davet/sunucu/render.txt
       - key: LOL2_VERITABANI
         sync: false # Neon bağlantı satırı
+      - key: LOL2_POSTA
+        sync: false # yayin/posta/ayar.json (isteğe bağlı: doğrulama ve şifre yenileme postası)
