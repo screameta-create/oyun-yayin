@@ -10,4 +10,6 @@ services:
     autoDeploy: false
     envVars:
       - key: LOL2_DAVET
-        sync: false
+        sync: false # yayin/davet/sunucu/render.txt
+      - key: LOL2_VERITABANI
+        sync: false # Neon bağlantı satırı
