@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: oyun-sunucu
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: "true"
+    startCommand: node baslat.cjs --sunucu
+    healthCheckPath: /
+    autoDeploy: false
+    envVars:
+      - key: LOL2_DAVET
+        sync: false
